@@ -1,0 +1,138 @@
+/* marrom #332418
+bege #B69679
+amarelo #E0A570
+cinza #8B7F74
+cinza escuro #61574E
+preto falso #38312B */
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #38312B;
+}
+
+/*header*/
+.logo img {
+    max-width: 200px;
+}
+
+nav {
+    margin: 4vh 4vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.paginas ul {
+    list-style: none;
+}
+
+.paginas ul li a {
+    color: #E0A570;
+    text-decoration: none;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 1.4rem;
+}
+
+
+/*banner*/
+
+.banner {
+    height: 650px;
+    padding: 8vh 8vw;
+    background-image: url(./img/nao-se-precipite-banner.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner .banner-texto h1 {
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.banner .banner-texto p {
+    color: #332418;
+    font-family: "Petit Formal Script", cursive;
+    font-size: 40px;
+    position: absolute;
+    z-index: 2;
+}
+
+.banner strong {
+    color: #E0A570;
+}
+
+h1 {
+    color: #E0A570;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 400;
+    font-size: 80px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    font-family: "Josefin Sans", sans-serif;
+    color: #B69679;
+    font-size: 1.4rem;
+}
+
+footer {
+    margin: 0;
+    background-color: #E0A570;
+    height: auto;
+    /* display: flex;
+    justify-content: space-between; */
+}
+
+footer p {
+    font-size: 16px;
+}
+
+.contatos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 74%;
+}
+
+.contatos a {
+    text-decoration: none;
+}
+
+.local, .whats, .insta {
+    justify-content: flex-end;
+    align-items: center;
+    display: flex;
+    gap: 26px;
+}
+
+.local img {
+    height: 26px;
+}
+
+.whats img {
+    height: 26px;
+}
+
+.insta img {
+    height: 26px;
+}
+
+footer .contatos p {
+    color: #38312B;
+    text-align: left;
+}
